@@ -12,7 +12,6 @@ public class Main {
             int random_number = (int)(Math.random()*100);
             while(true) {
                 System.out.println("Guess a number between 1 and 100"+ random_number);
-
                 if(!scanner.hasNextInt()) {
                     System.out.println("Invalid input. Try again");
                     scanner.next();
