@@ -1,4 +1,3 @@
-import java.sql.SQLOutput;
 import java.util.Scanner;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
@@ -11,7 +10,6 @@ public class Main {
 
         while(game_over) {
             int random_number = (int)(Math.random()*100);
-            int guess_number = 0;
             while(true) {
                 System.out.println("Guess a number between 1 and 100"+ random_number);
 
@@ -21,7 +19,7 @@ public class Main {
                     continue;
                 }
 
-                guess_number = scanner.nextInt();
+                int guess_number = scanner.nextInt();
                 if(guess_number != random_number) {
                     String result = random_number > guess_number ? "The number is higher than the random number" :  "The number is lower than the random number";
                     System.out.println(result);
